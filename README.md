@@ -41,6 +41,12 @@ pip install scikit-learn>=1.8.0
 Run the application:
 
 ```bash
+uv run main.py
+```
+
+Alternatively, if you prefer using Python directly:
+
+```bash
 python main.py
 ```
 
