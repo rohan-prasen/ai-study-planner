@@ -1,7 +1,7 @@
 [project]
 name = "studyplanner"
 version = "0.1.0"
-description = "Add your description here"
+description = "An intelligent study planner that uses machine learning to predict optimal study hours based on difficulty and urgency, helping you manage your time more effectively ✨"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
